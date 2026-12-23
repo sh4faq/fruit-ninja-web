@@ -2,6 +2,8 @@
 
 A Fruit Ninja clone you play with your own fingers. The webcam tracks your hand and you slice fruit by swiping in the air. A second tracker follows your face and shifts the 3D box behind the fruit as you move your head, so the screen looks deep.
 
+![A round in progress: sliced fruit, a three times combo and the webcam picture at the bottom](docs/game.jpg)
+
 Plain JavaScript, HTML and CSS, about 5,000 lines, with no framework and no build step.
 
 ## Play it
